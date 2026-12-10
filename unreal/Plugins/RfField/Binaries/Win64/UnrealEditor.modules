@@ -1,0 +1,8 @@
+{
+	"BuildId": "47537391",
+	"Modules": 
+	{
+		"RfCore": "UnrealEditor-RfCore.dll",
+		"RfField": "UnrealEditor-RfField.dll"
+	}
+}

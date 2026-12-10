@@ -1,0 +1,14 @@
+{
+	"Targets": [
+		{
+			"Name": "RfLab",
+			"Path": "..\\Source\\RfLab.Target.cs",
+			"Type": "Game"
+		},
+		{
+			"Name": "RfLabEditor",
+			"Path": "..\\Source\\RfLabEditor.Target.cs",
+			"Type": "Editor"
+		}
+	]
+}

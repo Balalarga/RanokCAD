@@ -1,0 +1,3 @@
+# clangd берёт флаги компиляции из сборки clang (cmake --preset clang).
+CompileFlags:
+  CompilationDatabase: build-clang
